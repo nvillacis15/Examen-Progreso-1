@@ -1,0 +1,16 @@
+package interfaz;
+
+import jdk.jshell.SourceCodeAnalysis;
+import org.w3c.dom.ls.LSOutput;
+
+import java.util.Scanner;
+
+public class mian {
+    Scanner sc = new Scanner(boolean estado);
+    Scanner sc = new Scanner(double nuevaVelocidad);
+    Scanner sc = new Scanner(double carga);
+    Scanner sc = new Scanner(double cargaMaxima);
+    Scanner sc = new Scanner(double velocidadRPM);
+
+
+}
