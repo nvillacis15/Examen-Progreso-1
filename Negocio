@@ -1,0 +1,72 @@
+package negocio;
+
+import java.sql.SQLOutput;
+
+public class bandatransportadora {
+    private String codigoBanda;
+    private boolean motorActivo;
+    private double velocidadRPM;
+    private double cargaMaxima;
+    private String ParoEmegergencia;
+    public double nuevaVelocidad;
+    public double carga;
+    public boolean estado;
+
+    public boolean isEstado() {
+        return estado;
+    }
+
+    public String getParoEmegergencia() {
+        return ParoEmegergencia;
+    }
+
+    public double getVelocidadRPM() {
+        this.velocidadRPM = velocidadRPM;
+        return velocidadRPM;
+    }
+
+    public void setCarga(double carga) {
+        this.carga = carga;
+    }
+
+    public void setmotorActivo(){
+        return;
+    }
+
+    public double getCargaMaxima() {
+        return cargaMaxima;
+    }
+    public String getCodigoBanda(){
+        this.codigoBanda = codigoBanda;
+        return codigoBanda;
+    }
+
+    public void setVelocidadRPM(double nuevaVelocidad){
+        if(nuevaVelocidad == 0 && nuevaVelocidad >3000)
+            nuevaVelocidad = 0;
+    }
+
+    public boolean isMotorActivo() {
+        return motorActivo;
+    }
+    if (motorActivo==0){
+        System.out.println("El motor se encuentra apagado");
+    }else if{
+        System.out.println("El motor se encuentra en la velocidad: " velocidadRPM);
+    }
+
+    if (velocidadRPM > 1500 && velocidadRPM < 0){
+        System.out.println("Motor por seguridad detenido");
+    }
+    if(velocidadRPM>0){
+        velocidadRPM = nuevaVelocidad;
+    }
+    if (carga> cargaMaxima){
+        velocidadRPM = 0;
+        System.out.println("La carga a sido superada  motor detenido");
+        return 0;
+    }
+    while (estado == 1){
+        System.out.println("Todo esta en orden");
+    }
+}
